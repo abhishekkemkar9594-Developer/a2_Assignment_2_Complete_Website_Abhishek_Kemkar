@@ -1,0 +1,1283 @@
+/*
+Author: Abhishek Kemkar
+File: styles.css
+Date: 22/11/2025
+*/
+
+/* Global Reset & CSS Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    width: 100%;
+    background: linear-gradient(to bottom, #FFA86A, #FF9F66);
+    padding: 2.2em 1em 1.4em 1em;
+    text-align: center;
+    color: #fff;
+}
+
+header .logo {
+    width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto 0.6em auto;
+}
+
+header h1 {
+    font-size: 2.2em;
+    font-weight: bold;
+}
+
+header .tagline {
+    margin-top: 0.25em;
+    font-size: 1.1em;
+}
+
+header::before,
+header::after {
+    content: none !important;
+}
+
+/* Mobile Navigation */
+.mobile-nav {
+    background-color: #8B4513;
+    padding: 0.7em 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-nav .logo {
+    height: 36px;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    text-decoration: none;
+}
+
+.site-name-mobile {
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.menu-icon {
+    color: #fff;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+/* Mobile Dropdown */
+#menu-links {
+    display: none;
+    background-color: #8B4513;
+    text-align: center;
+}
+
+#menu-links a {
+    display: block;
+    padding: 0.9em;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-top: 1px solid #FF9F66;
+}
+
+#menu-links a:hover {
+    background-color: #FF9F66;
+}
+
+/* Desktop Navigation */
+.main-nav {
+    display: none;
+    background-color: #8B4513;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0.5em 0;
+    text-align: right;
+    padding-right: 2.5em;
+}
+
+.main-nav li {
+    display: inline-block;
+    border-right: 1px solid #FF9F66;
+}
+
+.main-nav li:last-child {
+    border-right: none;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 0.75em 1.4em;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #FF9F66;
+}
+
+/* Hero (Content Plus Image) Section */
+.hero-wrapper {
+    max-width: 1500px;
+    margin: 1.2em auto;
+    padding: 0 1em;
+}
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.hero-text {
+    background-color: #FFF7EC;
+    padding: 0.8em 1.2em;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.hero-img-wrap {
+    background-color: #ffffff;
+    padding: 0.8em;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.hero-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.hero-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin-top: 0.6em;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: #FF9F66;
+    color: #fff;
+    padding: 0.3em 0.7em;
+    border-radius: 999px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+/* CTA (Call to Action) Button Styling */
+.cta-button,
+.btn,
+.tel-link {
+    display: inline-block;
+    background-color: #FF9F66;
+    color: #fff;
+    padding: 0.6em 1.3em;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta-button:hover {
+    background-color: #FF7F50;
+}
+
+/* Home page Content Wrapper Features */
+.home-content-wrapper {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 1.5em 2em;
+}
+
+.home-section-card {
+    background-color: #FFF7EC;
+    border-radius: 12px;
+    padding: 1.5em;
+    margin-bottom: 2em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Enhanced Links (Global Enhancement) */
+.enhanced-link {
+    color: #8B4513;
+    font-weight: bold;
+    text-decoration: none;
+    position: relative;
+}
+
+.enhanced-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 0;
+    bottom: -2px;
+    height: 2px;
+    background-color: #FF9F66;
+    transition: width 0.3s ease;
+}
+
+.enhanced-link:hover::after {
+    width: 100%;
+}
+
+/* Our Services & Our Staff pages Styling */
+.service-img {
+    max-width: 260px;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 0.7em;
+    box-shadow: 0 0 6px rgba(0,0,0,0.15);
+}
+
+.staff-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.staff-member {
+    background-color: #FFF7EC;
+    padding: 1.2em;
+    border-radius: 12px;
+    margin-bottom: 1.4em;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.10);
+}
+
+.staff-img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 0.7em;
+}
+
+/* Forms Styling */
+form {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 1em;
+    background-color: #FFFDF7;
+    border-radius: 10px;
+    margin-bottom: 1.3em;
+}
+
+label {
+    display: block;
+    margin-top: 0.5em;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.65em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 0.25em;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #8B4513;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0.5em;
+    margin-top: 2em;
+}
+
+footer a {
+    color: #FFEDD2;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 768px) {
+    
+    .mobile-nav { display: none; }
+    #menu-links { display: none; }
+    .main-nav { display: block; }
+}
+
+    .hero-inner { flex-direction: row; gap: 2em; }
+    .hero-text, .hero-img-wrap { width: 50%; }
+
+    .staff-member {
+        width: 30%;
+        display: inline-block;
+        margin: 1%;
+    }
+
+    .service-item {
+        display: flex;
+        gap: 1em;
+    }
+
+    .service-img {
+        max-width: 220px;
+    }
+}
+
+/* Page Cards Styling on the About page */
+.about-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2em 1.2em;
+}
+
+.about-card {
+    background-color: #FFF7EC;
+    padding: 1.8em;
+    margin-bottom: 2em;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.about-card h2 {
+    margin-bottom: 0.6em;
+    color: #8B4513;
+}
+
+.styled-list {
+    margin-left: 1.3em;
+    margin-top: 0.5em;
+}
+
+.styled-list li {
+    margin-bottom: 0.4em;
+}
+
+.cta-center {
+    text-align: center;
+    margin-top: 2em;
+}
+
+/* Our Services page Styling updates */
+
+.services-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2em 1.2em;
+}
+
+.services-page section {
+    margin-bottom: 2.5em;
+}
+
+.services-page h2 {
+    font-size: 1.9em;
+    color: #8B4513;
+    margin-bottom: 0.7em;
+    letter-spacing: 0.03em;
+    position: relative;
+}
+
+/* Underline Features used */
+.services-page h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 99px;
+    margin-top: 0.4em;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+}
+
+/* INTRO */
+.services-intro {
+    max-width: 900px;
+    margin: 0 auto 2em auto;
+}
+
+/* GRID */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+}
+
+@media (min-width: 760px) {
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* SERVICE CARDS */
+.services-card {
+    background-color: #FFF7EC;
+    padding: 1.3em 1.4em;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+}
+
+.services-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0.8em;
+}
+
+.services-card h3 {
+    color: #8B4513;
+    margin-bottom: 0.4em;
+}
+
+/* Dental Check-up Package Table Styling */
+.services-table-wrapper {
+    margin-top: 1.4em;
+}
+
+.services-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.services-table thead th {
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    color: #ffffff;
+    padding: 0.9em;
+    font-size: 1.02em;
+    text-align: left;
+}
+
+.services-table tbody td {
+    padding: 0.9em;
+    border-bottom: 1px solid #f3e2d2;
+}
+
+.services-table tbody tr:nth-child(even) {
+    background-color: #FFF7EC;
+}
+
+.services-table tbody tr:hover {
+    background-color: #FFE5CC;
+    transition: 0.25s ease;
+}
+
+.services-table tfoot td {
+    background-color: #FFECD2;
+    padding: 0.9em;
+    font-weight: bold;
+    text-align: center;
+    color: #8B4513;
+}
+
+/* CTA (Call to Action) Button Styling  */
+.services-cta {
+    text-align: center;
+    margin-top: 3em;
+}
+
+.services-cta p {
+    max-width: 700px;
+    margin: 0.5em auto 1.2em auto;
+}
+
+/* Heading Alignment Styling updates */
+.services-page section,
+.services-intro,
+.services-cta {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+/* Our Staff page aesthetic upgrades */
+
+.enhanced-staff-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.6em;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+@media (min-width: 700px) {
+    .enhanced-staff-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .enhanced-staff-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.staff-card {
+    background-color: #FFF7EC;
+    padding: 1.5em;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    text-align: center;
+}
+
+.staff-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 0.9em;
+}
+
+.staff-card h3 {
+    color: #8B4513;
+    margin-bottom: 0.3em;
+}
+
+.staff-role {
+    font-weight: bold;
+    color: #c26a2f;
+    margin-bottom: 0.6em;
+}
+
+.staff-intro {
+    max-width: 900px;
+    margin: 0 auto 2em auto;
+    text-align: center;
+}
+
+/* Our Staff page layout (original) */
+
+/* Restore original correct grid width */
+.staff-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Desktop: 3 across */
+@media (min-width: 900px) {
+    .staff-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Fix staff card width */
+.staff-member {
+    width: 100%;
+    background-color: #FFF7EC;
+    padding: 1.5em;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+/* Fix staff images - restore the original width */
+.staff-img {
+    width: 100%;
+    height: 260px !important;   /* proper portrait shape */
+    object-fit: cover !important;
+    border-radius: 10px;
+    margin-bottom: 0.9em;
+}
+
+/* Center alignment */
+.staff-member h3,
+.staff-member p {
+    margin: 0.4em 0;
+}
+
+/* Our Staff page - Heading Style */
+
+.staff-page h2 {
+    font-size: 1.9em;
+    color: #8B4513;
+    margin-bottom: 0.7em;
+    text-align: center;
+    letter-spacing: 0.03em;
+    font-weight: 700;
+    position: relative;
+}
+
+.staff-page h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    margin: 0.4em auto 0 auto;  /* center underline */
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+}
+
+/* Our Staff page - Heading Style (Left-aligned) */
+
+.staff-page h2 {
+    font-size: 1.9em;
+    color: #8B4513;
+    margin-bottom: 0.7em;
+    text-align: left;            /* Left aligned */
+    letter-spacing: 0.03em;
+    font-weight: 700;
+    position: relative;
+    padding-left: 0.2rem;        /* Slight Visual Alignment */
+}
+
+.staff-page h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    margin-top: 0.4em;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    margin-left: 0.2rem;                     /* Keeps the Underline aligned with the title */
+}
+
+/* Our Staff page - Aligning the heading with the left edge of staff cards/images */
+.staff-page .staff-heading-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 1.2rem;
+}
+
+.staff-page .staff-heading-wrap h2 {
+    margin-left: 0;            /* Removal of automatic centering */
+}
+
+.staff-page .staff-heading-wrap h2::after {
+    margin-left: 0; /* underline aligns correctly */
+}
+
+/* Our Staff Page - Spacing & Alignment upgrades for improvement & upgrades */
+
+/* 1. Better spacing between heading and cards */
+.staff-page .staff-heading-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 1.2rem;
+    margin-bottom: 2.2em; /* increased space */
+}
+
+/* 2. Align underline correctly */
+.staff-page .staff-heading-wrap h2::after {
+    margin-left: 0;
+}
+
+/* 3. Fix card alignment across devices */
+.staff-page .staff-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 2em;                /* space between cards */
+    grid-template-columns: 1fr; /* mobile default */
+    padding: 0 1.2rem;
+}
+
+/* Tablet layout: 2 columns */
+@media (min-width: 700px) {
+    .staff-page .staff-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Larger screens: 3 columns */
+@media (min-width: 1024px) {
+    .staff-page .staff-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* 4. Perfect vertical alignment for every card */
+.staff-page .staff-member {
+    background-color: #FFF7EC;
+    padding: 1.5em;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%; /* ensures equal height rows */
+}
+
+/* 5. Ensure images remain consistent */
+.staff-page .staff-member .staff-img {
+    width: 100%;
+    height: 260px;        /* uniform height */
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 0.8em;
+}
+
+/* 6. Make text vertically balanced */
+.staff-page .staff-member h3 {
+    margin-bottom: 0.3em;
+    color: #8B4513;
+}
+
+.staff-page .staff-member p {
+    flex-grow: 1;  /* makes cards even */
+}
+
+/* Contact Page - New Layout */
+
+.contact-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2em 1em 3em 1em;
+}
+
+.section-heading {
+    margin-bottom: 2em;
+}
+
+.section-heading p {
+    max-width: 900px;
+    margin-top: 0.5em;
+}
+
+/* Contact cards grid */
+.contact-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+    margin-bottom: 2.5em;
+}
+
+@media (min-width: 700px) {
+    .contact-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1050px) {
+    .contact-cards-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.contact-card {
+    background-color: #FFF7EC;
+    padding: 1.4em;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+}
+
+.contact-card h3 {
+    color: #8B4513;
+    margin-bottom: 0.5em;
+    font-size: 1.2em;
+}
+
+.contact-cta {
+    text-align: center;
+    margin-bottom: 3em;
+}
+
+/* Google Map Location Styling & Features */
+.map-container iframe {
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
+    border: none;
+}
+
+/* Booking Form Page Styling */
+
+.form-grid {
+    display: grid;
+    gap: 1.5em;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+fieldset {
+    background-color: #FFF7EC;
+    padding: 1.4em;
+    border-radius: 14px;
+    border: 1px solid #f0d4b8;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+legend {
+    font-weight: bold;
+    color: #8B4513;
+    margin-bottom: 0.6em;
+    font-size: 1.1em;
+}
+
+.error-message {
+    color: #cc0000;
+    font-size: 0.85em;
+    height: 1.1em;
+}
+
+.form-actions {
+    margin-top: 1.8em;
+    text-align: center;
+}
+
+/* Home & About pages - Achieving full width with consistent styling */
+
+/* Make Home & About pages full width */
+.home-page,
+.about-page {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 2em 1.5em !important;
+}
+
+/* Improve Home page heading & intro typography */
+.home-main-heading {
+    font-size: 2.1em;
+    font-weight: 700;
+    color: #8B4513;
+    margin-bottom: 0.4em;
+}
+
+.home-subtext {
+    font-size: 1.1em;
+    max-width: 900px;
+    margin-bottom: 1.2em;
+}
+
+/* Removing the beige box around the paragraph under the Hero section */
+.hero-text {
+    background: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Improved spacing in the Home intro */
+.home-top-section {
+    margin-top: 1.5em;
+    margin-bottom: 2.5em;
+}
+
+/* Free Check-up section styling & upgrades */
+.free-checkup-box {
+    background-color: #FFF7EC;
+    border-left: 5px solid #FF9F66;
+    padding: 1.5em 1.2em;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    max-width: 1000px;
+    margin: 2em auto;
+}
+
+.free-checkup-box h2 {
+    margin-bottom: 0.6em;
+    color: #8B4513;
+}
+
+.free-checkup-box ul {
+    margin-top: 0.7em;
+    margin-left: 1.2em;
+}
+
+/* Consistent Global Link Styling */
+
+a {
+    color: #8B4513;
+    font-weight: bold;
+    text-decoration: none;
+    position: relative;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background-color: #FF9F66;
+    transition: width 0.3s ease;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+/* Prevent nav/footer from getting underlines */
+.main-nav a::after,
+footer a::after,
+.menu-icon::after,
+.action-link::after {
+    display: none !important;
+}
+
+/* Home Page - Full Width Layout & New Sections */
+
+.home-page main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2em 1.5em;
+}
+
+/* Hero full-width */
+.hero-wide {
+    width: 100%;
+    margin-bottom: 2.5em;
+}
+
+.hero-wide-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+@media (min-width: 850px) {
+    .hero-wide-inner {
+        flex-direction: row;
+        align-items: center;
+        gap: 2.5em;
+    }
+}
+
+.hero-wide-text {
+    flex: 1;
+}
+
+.hero-wide-imgwrap {
+    flex: 1;
+}
+
+.hero-wide-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+
+/* Full-width fancy titles */
+.fancy-home-title {
+    font-size: 1.9em;
+    color: #8B4513;
+    margin-bottom: 0.7em;
+    position: relative;
+}
+
+.fancy-home-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    margin-top: 0.4em;
+}
+
+/* Contact, Email & Address improved styling */
+.link-rich {
+    font-weight: bold;
+    color: #8B4513;
+    text-decoration: none;
+    border-bottom: 2px solid #FF9F66;
+    padding-bottom: 2px;
+}
+
+.link-rich:hover {
+    color: #FF7F50;
+    border-bottom-color: #FF7F50;
+}
+
+/* Home page styling upgrades */
+.f1-card ul {
+    margin-top: 0.8em;
+    margin-left: 1.3em;
+}
+
+.f1-card li {
+    margin-bottom: 0.4em;
+}
+
+/* Footer Visibility & Alignment fixes */
+
+footer {
+    background-color: #8B4513 !important;
+    color: #fff !important;
+    text-align: center;
+    padding: 2em 1em !important;
+    margin-top: 3em;
+    border-top: none !important;
+    position: relative;
+}
+
+footer p {
+    margin: 0.4em 0;
+}
+
+footer a {
+    color: #FFEDD2 !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Removal of an underline bar that was appearing accidentally */
+footer::after {
+    display: none !important;
+}
+
+/* Home Page - Articles plus Annual Check-up sections */
+
+/* Fancy titles (same style as Our Services, Our Staff) */
+.fancy-home-title {
+    font-size: 1.9em;
+    color: #8B4513;
+    margin-bottom: 0.7em;
+    letter-spacing: 0.03em;
+    font-weight: 700;
+    position: relative;
+}
+
+.fancy-home-title::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    margin-top: 0.4em;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+}
+
+
+/* Articles grid Styling */
+.articles-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2em;
+    margin-top: 0.8em;
+}
+
+.article-card {
+    background-color: #FFF7EC;
+    padding: 1.2em;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.article-card h3 {
+    color: #8B4513;
+    margin-bottom: 0.4em;
+    font-size: 1.15em;
+}
+
+.article-card p {
+    margin-bottom: 0.6em;
+}
+
+@media (min-width: 750px) {
+    .articles-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1100px) {
+    .articles-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+/* Annual Dental Check-up section */
+.home-section-card ul {
+    margin-left: 1.3em;
+    margin-top: 0.6em;
+}
+
+.home-section-card ul li {
+    margin-bottom: 0.5em;
+}
+
+/* Global Rich Link Styling */
+.link-rich {
+    color: #8B4513;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #FF9F66;
+    padding-bottom: 2px;
+    transition: 0.25s ease;
+}
+
+.link-rich:hover {
+    color: #FF7F50;
+    border-bottom-color: #FF7F50;
+}
+
+/* About page Heading */
+.about-page .about-heading-wrap {
+    max-width: 1200px;
+    margin: 0 auto 2em auto;
+    padding-left: 1.2rem;
+}
+
+.about-page .about-heading-wrap h2 {
+    font-size: 1.9em;
+    color: #8B4513;
+    font-weight: 700;
+    margin-bottom: 0.4em;
+    position: relative;
+}
+
+.about-page .about-heading-wrap h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    margin-top: 0.4em;
+}
+
+/* About page card refinements & upgrades */
+.about-page .about-card {
+    background-color: #FFF7EC;
+    padding: 1.8em;
+    margin-bottom: 2em;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.about-page .about-card h3 {
+    color: #8B4513;
+    margin-bottom: 0.6em;
+}
+
+.about-page .tech-note {
+    margin-top: 1em;
+    font-weight: bold;
+    color: #8B4513;
+}
+
+/* About page - Full Width Layout matching the Home page */
+
+.about-page .about-wrapper {
+    max-width: 1200px;       /* Same width as Home */
+    margin: 0 auto;
+    padding: 2em 1.2em;      /* Adding side spacing */
+}
+
+.about-page .about-card {
+    width: 100%;             /* Ensureing full usable width */
+    max-width: 100%;
+}
+
+/* Fixing Underline alignment for the Services CTA heading */
+.services-cta h2.fancy-home-title {
+    position: relative;
+    display: inline-block;   /* Shrink the element to the available text width */
+    text-align: left;
+}
+
+/* Container must center the heading block */
+.services-cta {
+    text-align: center !important;
+}
+
+/* Proper underline starting below the first letter above the CTA button */
+.services-cta h2.fancy-home-title::after {
+    content: "";
+    display: block;
+    width: 80px;   /* same underline width as other headings */
+    height: 4px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    margin-top: 0.4em;
+    margin-left: 0;   /* <-- underline aligns under the “N” */
+}
+
+/* Fix underline alignment for the Services CTA heading */
+
+/* Keeping the heading width only as wide as the text */
+.services-cta {
+    text-align: center;
+}
+
+.services-cta h2 {
+    position: relative;
+    display: inline-block;   /* Shrink to text width */
+    text-align: left;        /* so underline starts at the N in "Not" */
+    margin-bottom: 0.7em;
+}
+
+/* Override the generic .services-page h2::after just for this heading */
+.services-cta h2::after {
+    content: "";
+    position: absolute;
+    left: 0;                 /* start exactly under the first letter */
+    bottom: -0.35em;         /* little gap under the text */
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+    margin: 0;
+}
+
+/* Fix underline alignment for the Contact page CTA heading */
+
+.contact-cta {
+    text-align: center;
+}
+
+.contact-cta h2 {
+    position: relative;
+    display: inline-block;   /* Shrink to text width */
+    text-align: left;        /* underline starts at the first letter */
+    margin-bottom: 0.7em;
+}
+
+/* Underline style matching the Services CTA */
+.contact-cta h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.35em;
+    width: 80px;
+    height: 4px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #FF9F66, #FFB88A);
+}
+
+.contact-cta .cta-button {
+    margin-top: 1.2em;   /* adjusting value as per the requirement */
+}
+
+/* Fix spacing above the Our Staff page heading */
+.staff-page .staff-heading-wrap,
+.staff-page h2:first-of-type {
+    margin-top: 2.8rem !important;
+}

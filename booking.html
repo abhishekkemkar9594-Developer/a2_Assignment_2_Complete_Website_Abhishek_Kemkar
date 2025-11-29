@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | 100SMILES Dental Care</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- Mobile Navigation -->
+<div class="mobile mobile-nav">
+    <a href="index.html" class="logo-link">
+        <img src="images/dentalcarelogo.jpg" alt="100SMILES Dental Logo" class="logo">
+        <span class="site-name-mobile">100SMILES</span>
+    </a>
+
+    <a href="javascript:void(0)" id="menu-icon" class="menu-icon">&#9776;</a>
+</div>
+
+<div id="menu-links" class="mobile">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="staff.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="active action-link" href="booking.html">Book Now</a></li>
+    </ul>
+</div>
+
+<!-- Header Section for Desktop / Tablet -->
+<header class="tablet-desktop site-header">
+    <div class="header-inner">
+        <img src="images/dentalcarelogo.jpg" alt="100SMILES Logo" class="logo">
+        <div class="header-text">
+            <h1>Book an Appointment</h1>
+            <p class="tagline">Quick, easy & convenient online booking.</p>
+        </div>
+    </div>
+</header>
+
+<!-- Main Navigation for Desktop / Tablet -->
+<nav class="tablet-desktop main-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="staff.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="active action-link" href="booking.html">Book Now</a></li>
+    </ul>
+</nav>
+
+<!-- Main Content -->
+<main class="services-page">
+
+    <!-- INTRO -->
+    <section class="services-intro">
+        <h2>Online Appointment Request</h2>
+        <p>
+            Fill in the form below to request an appointment. A team member will get in touch to confirm your time. Fields marked with <strong>*</strong> are required.
+        </p>
+    </section>
+
+    <!-- Form -->
+    <form id="booking-form" novalidate>
+
+        <div class="form-grid">
+
+            <!-- Personal Details -->
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname">
+                <p class="error-message" id="fullname-error"></p>
+
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email">
+                <p class="error-message" id="email-error"></p>
+
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone">
+                <p class="error-message" id="phone-error"></p>
+            </fieldset>
+
+            <!-- Appointment Details -->
+            <fieldset>
+                <legend>Appointment Details</legend>
+
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" name="date">
+                <p class="error-message" id="date-error"></p>
+
+                <label for="time">Preferred Time *</label>
+                <input type="time" id="time" name="time">
+                <p class="error-message" id="time-error"></p>
+
+                <label for="treatment">Select Treatment *</label>
+                <select id="treatment" name="treatment">
+                    <option value="">-- Please choose --</option>
+                    <option value="General Check-Up">General Check-Up</option>
+                    <option value="Scale & Clean">Scale & Clean</option>
+                    <option value="Fillings">Fillings</option>
+                    <option value="Children's Dentistry">Children's Dentistry</option>
+                    <option value="Emergency Visit">Emergency Visit</option>
+                </select>
+                <p class="error-message" id="treatment-error"></p>
+            </fieldset>
+
+            <!-- Additional Notes -->
+            <fieldset>
+                <legend>Additional Notes</legend>
+                <label for="notes">Anything we should know? (optional)</label>
+                <textarea id="notes" name="notes"></textarea>
+            </fieldset>
+
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="cta-button">Submit Booking Request</button>
+        </div>
+    </form>
+
+</main>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy; 2025 100SMILES Dental Care</p>
+    <p>33 Fantail Street, Razole, Queensland</p>
+    <p>
+        <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a> |
+        Phone: <a href="tel:0750005599" class="link-rich">07 5000 5599</a>
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
